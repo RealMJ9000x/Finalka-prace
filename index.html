@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reaction Click Trainer</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- import map for CDNs -->
+  <script type="importmap">
+  {
+    "imports": {
+      "chartjs": "https://esm.sh/chart.js@4.4.0/auto"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="container">
+    <h1>Reaction Click Trainer</h1>
+
+    <section class="panel">
+      <div id="target" class="target">Wait</div>
+      <div class="info">
+        <div>Attempt <span id="attemptNum">0</span>/5</div>
+        <div>Last: <span id="lastResult">—</span></div>
+        <div><button id="resetBtn">Reset</button></div>
+      </div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <h2>Results</h2>
+      <ol id="resultsList"></ol>
+      <canvas id="resultsChart" width="600" height="300"></canvas>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+

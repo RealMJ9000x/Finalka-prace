@@ -1,0 +1,62 @@
+:root{
+  --bg:#ffffff;
+  --card:#f7f7f7;
+  --accent:#222;
+  --muted:#666;
+  --success:#0a84ff;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.container{
+  width:760px;
+  max-width:96%;
+}
+h1{margin:0 0 16px;font-size:20px}
+.panel{
+  display:flex;
+  gap:16px;
+  align-items:center;
+  background:var(--card);
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+}
+.target{
+  width:260px;
+  height:140px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  font-weight:600;
+  border-radius:8px;
+  background:#e9e9ea;
+  user-select:none;
+  cursor:pointer;
+}
+.target.click{
+  background:var(--success);
+  color:white;
+}
+.info{display:flex;flex-direction:column;gap:8px;color:var(--muted)}
+#resetBtn{
+  padding:8px 12px;
+  border-radius:6px;
+  border:1px solid #ddd;
+  background:white;
+  cursor:pointer;
+}
+.results{margin-top:16px;background:var(--card);padding:12px;border-radius:8px}
+.hidden{display:none}
+ol{margin:8px 0 12px;padding-left:18px}
+
